@@ -40,7 +40,7 @@ export default function App() {
     <>
       <nav>
         {NAV.map(n => <a key={n} href={`#${n.toLowerCase()}`}>{n}</a>)}
-        <a href={LI} target="_blank" rel="noopener noreferrer">Resume</a>
+       <a href="/Anmol_Gangawat_MERN_Developer_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
       </nav>
 
       <section id="about">
