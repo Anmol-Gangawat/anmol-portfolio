@@ -31,13 +31,18 @@ export const SK: [string, [string, string][]][] = [['Programming Languages',[['J
 // [name, badge key, description, tags]
 // [name, badge key, description, tags, website]
 export const PJ: [string, string, string, string[], string][] = [
+['RSLDC Live Dekho','rn','The RSLDC Live Camera Monitoring System is a real-time surveillance and governance tool operated by the Rajasthan Skill & Livelihoods Development Corporation (RSLDC) to monitor its skill development centers across Rajasthan.',['React', 'Next.js','Node.js','PostGrace'],'https://www.rsldclivedekho.in'],
+['Koala-Trans','rn','Koala-Trans is a transportation service platform based in Australia that helps customers access reliable transport and moving services.',['React', 'Next.js','Node.js','MySQL'],'https://transfront.jsuite.in/login'],
 ['Move My Stuff','rn','A logistics app for moving services with real-time tracking and a central issue system, which cut issue resolution time by 50%.',['React Native','Node.js','Socket.io','MongoDB'],'https://play.google.com/store/apps/details?id=app.movemystuff.com.au'],
-['Book-A-Mover','rn','A booking app in the logistics suite that connects customers with movers and keeps every request organised.',['React Native','Node.js','MongoDB'],'https://crm.bookamover.com.au'],
 ['Car-Lelo App','re','An automotive and finance platform with an admin dashboard and loan processing modules that improved efficiency by 20%.',['React.js','Redux','Node.js','MySQL'],'https://play.google.com/store/apps/details?id=sales.carlelo.com&pli=1'],
 ['Paisa-Lello Web','re','A web portal for automotive finance, with reusable components and optimised API integrations.',['React.js','Node.js','MySQL'],'https://www.paisalello.com'],
 ['Paisa-Lello CRM','re','A CRM for the automotive finance team to manage customers and loan applications.',['React.js','Node.js','MySQL'],'https://crm.paisalello.com'],
 ['Sparky Web','re','A warehouse and retail web platform with secure token login that helped drive a 40% increase in online sales.',['React.js','Express.js','Passport.js','JWT'],'https://sparkywarehouse.com.au/indexMain'],
 ['Sparky CRM','nd','A CRM for warehouse and retail teams with customised product workflows that improved efficiency by 30%.',['React.js','Node.js','SQL'],'https://cms.sparkywarehouse.com.au/login'],
-['POS System','nx','A point-of-sale system with real-time inventory and automated vouchers that lifted warehouse sales efficiency by 15%.',['Next.js','GraphQL','AWS','MySQL'],'https://portal.cyrusretail.com.au/auth/signin/'],
+['POS System','nx','A point-of-sale system with real-time inventory and automated vouchers that lifted warehouse sales efficiency by 15%.',['Next.js','Redux','AWS','MySQL'],'https://pos-front.jsuite.in'],
+['Cyrus System','nx','A Cyrus system with real-time inventory and automated vouchers that lifted warehouse and manage orders',['Next.js','GraphQL','AWS','MySQL'],'https://portal.cyrusretail.com.au/auth/signin/'],
 ['Koala Living','nx','An e-commerce website for home and living products, built for fast browsing and smooth checkout.',['React.js','Node.js','E-commerce'],'https://koalaliving.com.au'],
+['Book-A-Mover','rn','A booking app in the logistics suite that connects customers with movers and keeps every request organised.',['React Native','Node.js','MongoDB'],'https://crm.bookamover.com.au'],
+['Live Dekho','rn','The Live Camera Monitoring System is a real-time surveillance and governance tool operated by the Rajasthan Skill & Livelihoods Development Corporation (RSLDC) to monitor its skill development centers across Rajasthan.',['React', 'Next.js','Node.js','PostGrace'],'https://liversldc.in'],
+
 ]

@@ -48,13 +48,13 @@ export default function App() {
         <h1 className="hi">Hi there, I am <span className="nm">Anmol Gangawat.</span></h1>
         <p className="roles">MERN Stack Developer 💻 Senior Full-Stack 🛠️ React Native 📱 Freelancer 🤝</p>
         <a
-  className="btn"
-  href="https://wa.me/919773527542?text=Hi%20Anmol%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk."
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Let’s Talk
-</a>
+          className="btn"
+          href="https://wa.me/919773527542?text=Hi%20Anmol%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Let’s Talk
+        </a>
         <div className="follow">
           Follow me here
           <div className="sq">
@@ -112,13 +112,13 @@ export default function App() {
                 <h3>{group}</h3>
                 <div className="it">
                   {items.map(([label, k]) => {
-  const [Ic, color] = ICONS[k]
-  return (
-    <div className="i" key={label}>
-      <b style={{ color }}><Ic /></b>{label}
-    </div>
-  )
-})}
+                    const [Ic, color] = ICONS[k]
+                    return (
+                      <div className="i" key={label}>
+                        <b style={{ color }}><Ic /></b>{label}
+                      </div>
+                    )
+                  })}
                 </div>
               </div>
             ))}
@@ -136,9 +136,9 @@ export default function App() {
                 <h3>{name}</h3>
                 <span className="pub">Production</span>
                 <div className="ic">
-  <a href={GH} target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Icon svg={I.gh} /></a>
-  <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name}`}><Icon svg={I.eye} /></a>
-</div>
+                  <a href={GH} target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Icon svg={I.gh} /></a>
+                  <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name}`}><Icon svg={I.eye} /></a>
+                </div>
                 <p>{text}</p>
                 <div className="tg">{tags.map(t => <span key={t}>{t}</span>)}</div>
               </div>
